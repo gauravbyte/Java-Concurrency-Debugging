@@ -21,8 +21,10 @@ public class DeadlockOrder {
             }
         });
 
+
         t1.start(); t2.start();
         t1.join(2000); t2.join(2000);
+        //wait for each thread for completing the for 2 seconds
         System.out.println("If it hangs here -> deadlock.");
 
         // TASK: Remove deadlock.
